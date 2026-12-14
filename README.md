@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="docs/banner.svg" alt="Sketch Cafe banner" width="100%" />
+  <img src=".github/assets/banner.png" alt="Sketch Cafe banner" width="100%" />
 </div>
 
 <h1 align="center">Sketch Cafe</h1>
@@ -78,5 +78,5 @@ Then open http://localhost:8080.
 index.html · menu.html · cart.html · checkout.html
 order-confirmed.html · login.html · contact.html
 style.css · menu.css · cart.css · checkout.css · login.css · contact.css
-docs/banner.svg
+.github/assets/banner.png
 ```
